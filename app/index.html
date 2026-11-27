@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Radar — Black Friday 2026</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="views.js"></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday · 27 Nov 2026</p>
+    <h1><a href="#/">Bargain Radar</a></h1>
+    <p class="tagline">Thirty Black Friday deals, each one checked today — with an honest
+    verdict on whether it is really a deal.</p>
+  </div>
+</header>
+<section class="controls wrap" aria-label="Find a deal">
+  <label class="search-label">Search
+    <input id="search" type="search" placeholder="Try “air fryer”, “TV”, “LEGO”…">
+  </label>
+  <div id="categories" class="chips" role="group" aria-label="Category"></div>
+  <div class="picks">
+    <label>Store
+      <select id="store"></select>
+    </label>
+    <label>Discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sort">
+        <option value="best">Best deals first</option>
+        <option value="discount">Biggest discount</option>
+        <option value="low">Lowest price</option>
+        <option value="high">Highest price</option>
+        <option value="az">Name A–Z</option>
+      </select>
+    </label>
+  </div>
+  <p id="count" class="count" aria-live="polite"></p>
+</section>
+<main id="app" class="wrap"></main>
+<footer class="wrap">
+  <p>Every price on this board was read on 27 November 2026 at the store named,
+  or in a deals source naming that store. Prices can change and stock can run
+  out — check the price at checkout before you buy. Bargain Radar is not
+  affiliated with any store listed here.</p>
+  <p class="fine">30 deals · 8 stores · checked 27 Nov 2026, 08:20 UTC</p>
+</footer>
+</body>
+</html>
